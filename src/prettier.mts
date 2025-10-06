@@ -4,7 +4,7 @@ import inquirer from "inquirer";
 
 import { exec, readJSON, writeJSON } from "./utils.mjs";
 
-import JSON_CONFIG from "./.prettierrc.json" assert { type: "json" };
+const JSON_CONFIG = "@avicenne-studio/prettier-config";
 
 const DEV_DEPENDENCIES = ["@avicenne-studio/prettier-config"];
 const CONFIG_FILE = ".prettierrc.json";

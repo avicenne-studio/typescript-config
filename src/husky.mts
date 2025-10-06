@@ -12,7 +12,7 @@ import {
   writeJSON,
 } from "./utils.mjs";
 
-import PRE_COMMIT_HOOK from "./.husky/pre-commit.json" assert { type: "json" };
+const PRE_COMMIT_HOOK = ["#!/usr/bin/env sh", "npm run lint"];
 
 const DEV_DEPENDENCIES = ["husky"];
 const SCRIPTS = {

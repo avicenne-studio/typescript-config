@@ -51,7 +51,7 @@ if (huskyTasks.length !== 0) {
 if (prompts.length === 0) process.exit();
 
 if (
-  !process.stdin.isTTY ||
+  process.stdin.isTTY === false ||
   ((process.env.npm_command === "install" ||
     process.env.npm_command === "link") &&
     process.env.npm_config_progress !== "")

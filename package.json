@@ -16,6 +16,13 @@
     "eslint"
   ],
   "author": "Aurélien <git@garnier.dev> (https://garnier.dev)",
+  "contributors": [
+    "Faris Chtatou <faris.manage@gmail.com>"
+  ],
+  "maintainers": [
+    "Aurélien <git@garnier.dev> (https://garnier.dev)",
+    "Faris Chtatou <faris.manage@gmail.com>"
+  ],
   "license": "ISC",
   "scripts": {
     "postinstall": "node dist/index.mjs",

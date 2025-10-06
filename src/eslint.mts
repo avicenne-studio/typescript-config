@@ -5,7 +5,9 @@ import inquirer from "inquirer";
 
 import { exec, readJSON, writeJSON } from "./utils.mjs";
 
-import JSON_CONFIG from "./.eslintrc.json" assert { type: "json" };
+const JSON_CONFIG = {
+  extends: "@avicenne-studio",
+};
 
 const DEV_DEPENDENCIES = ["@avicenne-studio/eslint-config"];
 const CONFIG_FILE = ".eslintrc.json";
